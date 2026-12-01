@@ -4,6 +4,12 @@ body{
     padding: 8px;
 }
 
+.barrel{
+    display: flex;
+    gap: 10px;
+    height: 100%;
+}
+
 header{
     position: relative;
 }
@@ -102,6 +108,7 @@ header{
 
 .setting > span{
     transition: 0.2s;
+    cursor: pointer;
 }
 
 .setting > span:hover{
@@ -116,7 +123,7 @@ header{
 }
 
 .charts{
-    width: 80px;
+    width: 72px;
     height: 735px;
     display: flex;
     flex-direction: column;
@@ -135,7 +142,7 @@ header{
     flex-shrink: 0;
 }
 
-.my-library img {
+.my-library > img {
     display: block;
     width: 100%;
     height: 100%;
@@ -161,4 +168,62 @@ header{
     height: 48px;
     padding: 10px;
     border-radius: 20%;
+}
+
+.charts> .playlists > div > img:hover{
+    background-color: #1d1d1d;
+}
+@property --c1 {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #212121;
+}
+
+.hangout {
+  width: 69%;
+  background-color: #121212;
+  background-image: linear-gradient(to bottom, var(--c1), #121212 200px);
+  border-radius: 8px;
+  padding-inline: 40px;
+  transition: --c1 1s ease;
+}
+
+.hangout:hover {
+  --c1: #093c1b;
+}
+
+.category{
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.category > div{
+    width: auto;
+    height: 24px;
+    background-color: rgba(51, 51, 51, 0.7);
+    border-radius: 116px;
+    padding: 4px 12px 4px 12px;
+}
+
+.category > div:hover{
+    background-color: rgba(68, 68, 68, 0.7);
+}
+
+.category > div:focus{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.box{
+    width: 320px;
+    height: 64px;
+    background-color: #333333;
+    border-radius: 4px;
+}
+
+.box:hover{
+    
 }

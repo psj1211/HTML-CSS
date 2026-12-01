@@ -15,6 +15,7 @@ body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    user-select: none;
 }
 
 hr {
@@ -134,8 +135,7 @@ hr {
     color: #000;
 }
 
-.title:hover,
-.author:hover {
+.title:hover, .author:hover {
     text-decoration: underline;
 }
 
@@ -155,6 +155,7 @@ hr {
 .genre {
     display: flex;
     flex-direction: column;
+
 }
 
 .genre-title {
